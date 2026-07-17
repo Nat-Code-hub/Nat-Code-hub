@@ -3,8 +3,7 @@
 <h3 align="center">Junior Backend Developer | Java • Spring Boot • SQL</h3>
 
 <p align="center">
-Passionate about backend development and building practical applications with Java and Spring Boot.
-Recently graduated in Multiplatform Application Development (DAM), currently looking for my first opportunity as a Backend Developer.
+I enjoy backend development and creating practical applications with Java and Spring Boot. A recent graduate in Multiplatform Application Development (DAM), I'm currently seeking my first opportunity as a backend developer.
 </p>
 
 ---
